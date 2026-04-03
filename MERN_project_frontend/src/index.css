@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #ffffff;
+    --foreground: #0f172a;
+    --primary: #ff5200;
+    --primary-hover: #e64a00;
+    --surface: #f8fafc;
+    --border: #e2e8f0;
+  }
+
+  .dark {
+    --background: #0f172a;
+    --foreground: #f8fafc;
+    --primary: #ff5200;
+    --primary-hover: #e64a00;
+    --surface: #1e293b;
+    --border: #334155;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground transition-colors duration-200 antialiased;
+  }
+}
+
+/* Custom Utilities for glassmorphism */
+@layer utilities {
+  .glass {
+    @apply bg-white/70 dark:bg-slate-900/70 backdrop-blur-md border border-white/20 dark:border-slate-800/50 shadow-sm shadow-black/5;
+  }
+}
