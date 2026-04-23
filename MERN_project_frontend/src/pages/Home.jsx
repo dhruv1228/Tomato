@@ -16,7 +16,7 @@ const FEATURED_RESTAURANTS = [
     cuisine: ['American', 'Burgers'],
     deliveryTime: '20-30',
     location: 'Downtown',
-    priceRange: '$$'
+    priceRange: '₹₹'
   },
   {
     id: '2',
@@ -26,7 +26,7 @@ const FEATURED_RESTAURANTS = [
     cuisine: ['Japanese', 'Sushi'],
     deliveryTime: '30-45',
     location: 'Westside',
-    priceRange: '$$$'
+    priceRange: '₹₹₹'
   },
   {
     id: '3',
@@ -36,7 +36,7 @@ const FEATURED_RESTAURANTS = [
     cuisine: ['Italian', 'Pizza'],
     deliveryTime: '25-40',
     location: 'North Ave',
-    priceRange: '$$'
+    priceRange: '₹₹'
   }
 ];
 
@@ -45,7 +45,7 @@ const POPULAR_FOODS = [
     id: 'f1',
     name: 'Classic Cheeseburger',
     description: 'Juicy 100% beef patty with melted cheddar, lettuce, tomato and special sauce.',
-    price: 12.99,
+    price: 189,
     image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&q=80',
     isVeg: false
   },
@@ -53,7 +53,7 @@ const POPULAR_FOODS = [
     id: 'f2',
     name: 'Spicy Tuna Roll',
     description: 'Fresh yellowfin tuna with spicy mayo, cucumber, and scallions.',
-    price: 14.50,
+    price: 109,
     image: 'https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&q=80',
     isVeg: false
   },
@@ -61,7 +61,7 @@ const POPULAR_FOODS = [
     id: 'f3',
     name: 'Margherita Pizza',
     description: 'Classic pizza with San Marzano tomato sauce, fresh mozzarella, and basil.',
-    price: 16.00,
+    price: 169,
     image: 'https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&q=80',
     isVeg: true
   }

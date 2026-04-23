@@ -146,7 +146,7 @@ const Checkout = () => {
                 <div className="mt-8 flex justify-between items-center pt-6 border-t border-border">
                   <Button variant="ghost" onClick={() => setStep(1)}>Back to Address</Button>
                   <Button size="lg" className="px-8 shadow-lg shadow-primary/30" onClick={handlePayment} isLoading={isProcessing}>
-                    <Lock size={16} className="mr-2" /> Pay ${(totalPrice + 5.00).toFixed(2)}
+                    <Lock size={16} className="mr-2" /> Pay ₹{(totalPrice + 5.00).toFixed(2)}
                   </Button>
                 </div>
               </motion.div>
@@ -202,7 +202,7 @@ const Checkout = () => {
                       </div>
                     </div>
                     <span className="font-semibold text-sm shrink-0 whitespace-nowrap ml-4">
-                      ${(item.price * item.quantity).toFixed(2)}
+                      ₹{(item.price * item.quantity).toFixed(2)}
                     </span>
                   </div>
                 ))}
@@ -211,19 +211,19 @@ const Checkout = () => {
               <div className="space-y-3 text-sm border-t border-border pt-4">
                 <div className="flex justify-between text-gray-500">
                   <span>Subtotal</span>
-                  <span>${totalPrice.toFixed(2)}</span>
+                  <span>₹{totalPrice.toFixed(2)}</span>
                 </div>
                 <div className="flex justify-between text-gray-500">
                   <span>Delivery Fee</span>
-                  <span>$3.00</span>
+                  <span>₹50</span>
                 </div>
                 <div className="flex justify-between text-gray-500">
                   <span>Taxes</span>
-                  <span>$2.00</span>
+                  <span>₹12</span>
                 </div>
                 <div className="flex justify-between font-bold text-lg pt-3 border-t border-border">
                   <span>Total</span>
-                  <span className="text-primary">${(totalPrice + 5.00).toFixed(2)}</span>
+                  <span className="text-primary">₹{(totalPrice + 62.00).toFixed(2)}</span>
                 </div>
               </div>
             </div>

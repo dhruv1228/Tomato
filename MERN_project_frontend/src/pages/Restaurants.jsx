@@ -6,12 +6,12 @@ import Button from '../components/ui/Button';
 
 // Dummy Data
 const RESTAURANTS = [
-  { id: '1', name: 'Burger Joint', image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&q=80', rating: 4.8, cuisine: ['American', 'Burgers'], deliveryTime: '20-30', location: 'Downtown', priceRange: '$$' },
-  { id: '2', name: 'Sushi Master', image: 'https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&q=80', rating: 4.9, cuisine: ['Japanese', 'Sushi'], deliveryTime: '30-45', location: 'Westside', priceRange: '$$$' },
-  { id: '3', name: 'Pizza Express', image: 'https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&q=80', rating: 4.6, cuisine: ['Italian', 'Pizza'], deliveryTime: '25-40', location: 'North Ave', priceRange: '$$' },
-  { id: '4', name: 'Taco Fiesta', image: 'https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&q=80', rating: 4.5, cuisine: ['Mexican', 'Tacos'], deliveryTime: '15-25', location: 'Southside', priceRange: '$' },
-  { id: '5', name: 'Curry House', image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&q=80', rating: 4.7, cuisine: ['Indian', 'Curry'], deliveryTime: '35-50', location: 'Downtown', priceRange: '$$' },
-  { id: '6', name: 'Vegan Delight', image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=80', rating: 4.9, cuisine: ['Healthy', 'Vegan'], deliveryTime: '20-35', location: 'Eastside', priceRange: '$$$' },
+  { id: '1', name: 'Burger Joint', image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&q=80', rating: 4.8, cuisine: ['American', 'Burgers'], deliveryTime: '20-30', location: 'Downtown', priceRange: '₹₹' },
+  { id: '2', name: 'Sushi Master', image: 'https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&q=80', rating: 4.9, cuisine: ['Japanese', 'Sushi'], deliveryTime: '30-45', location: 'Westside', priceRange: '₹₹₹' },
+  { id: '3', name: 'Pizza Express', image: 'https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&q=80', rating: 4.6, cuisine: ['Italian', 'Pizza'], deliveryTime: '25-40', location: 'North Ave', priceRange: '₹₹' },
+  { id: '4', name: 'Taco Fiesta', image: 'https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&q=80', rating: 4.5, cuisine: ['Mexican', 'Tacos'], deliveryTime: '15-25', location: 'Southside', priceRange: '₹' },
+  { id: '5', name: 'Curry House', image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&q=80', rating: 4.7, cuisine: ['Indian', 'Curry'], deliveryTime: '35-50', location: 'Downtown', priceRange: '₹₹' },
+  { id: '6', name: 'Vegan Delight', image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=80', rating: 4.9, cuisine: ['Healthy', 'Vegan'], deliveryTime: '20-35', location: 'Eastside', priceRange: '₹₹₹' },
 ];
 
 const CUISINES = ['All', 'American', 'Japanese', 'Italian', 'Mexican', 'Indian', 'Healthy'];

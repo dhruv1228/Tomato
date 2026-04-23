@@ -119,7 +119,7 @@ const UserDashboard = () => {
                     
                     <div className="flex items-center justify-between w-full sm:w-auto gap-6 mt-4 sm:mt-0">
                       <div className="text-right flex-1 sm:flex-none">
-                        <div className="font-bold text-lg">${order.total.toFixed(2)}</div>
+                        <div className="font-bold text-lg">₹{order.total.toFixed(2)}</div>
                         <div className={`text-xs font-semibold px-2 py-1 rounded w-max ml-auto mt-1 ${
                           order.status === 'Delivered' ? 'bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400' : 'bg-yellow-100 text-yellow-700 dark:bg-yellow-900/30 dark:text-yellow-400'
                         }`}>

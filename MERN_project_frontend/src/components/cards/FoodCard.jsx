@@ -36,7 +36,7 @@ const FoodCard = ({ food, restaurantId }) => {
           </div>
           <p className="text-gray-500 text-sm line-clamp-2 mb-2">{description}</p>
         </div>
-        <div className="font-bold text-lg">${price.toFixed(2)}</div>
+        <div className="font-bold text-lg">₹{price.toFixed(2)}</div>
       </div>
       
       <div className="relative w-32 shrink-0">

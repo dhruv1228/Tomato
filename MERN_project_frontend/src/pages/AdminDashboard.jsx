@@ -4,7 +4,7 @@ import { LayoutDashboard, Users, Store, DollarSign, Calendar, TrendingUp } from 
 import Button from '../components/ui/Button';
 
 const STATS = [
-  { label: 'Total Revenue', value: '$12,450', icon: <DollarSign size={20} className="text-green-500" />, change: '+12.5%' },
+  { label: 'Total Revenue', value: '₹12,450', icon: <DollarSign size={20} className="text-green-500" />, change: '+12.5%' },
   { label: 'Active Orders', value: '45', icon: <Store size={20} className="text-blue-500" />, change: '+5.2%' },
   { label: 'Total Users', value: '1,240', icon: <Users size={20} className="text-purple-500" />, change: '+18.1%' },
   { label: 'Reservations', value: '28', icon: <Calendar size={20} className="text-orange-500" />, change: '-2.4%' },
@@ -98,10 +98,10 @@ const AdminDashboard = () => {
               </thead>
               <tbody className="divide-y divide-border text-sm">
                 {[
-                  { id: '#1234', customer: 'John Doe', restaurant: 'Burger Joint', amount: '$24.99', status: 'Completed' },
-                  { id: '#1235', customer: 'Jane Smith', restaurant: 'Sushi Master', amount: '$45.50', status: 'Processing' },
-                  { id: '#1236', customer: 'Bob Johnson', restaurant: 'Pizza Express', amount: '$32.00', status: 'Pending' },
-                  { id: '#1237', customer: 'Alice Brown', restaurant: 'Taco Fiesta', amount: '$18.75', status: 'Completed' },
+                  { id: '#1234', customer: 'John Doe', restaurant: 'Burger Joint', amount: '₹24.99', status: 'Completed' },
+                  { id: '#1235', customer: 'Jane Smith', restaurant: 'Sushi Master', amount: '₹45.50', status: 'Processing' },
+                  { id: '#1236', customer: 'Bob Johnson', restaurant: 'Pizza Express', amount: '₹32.00', status: 'Pending' },
+                  { id: '#1237', customer: 'Alice Brown', restaurant: 'Taco Fiesta', amount: '₹18.75', status: 'Completed' },
                 ].map((row) => (
                   <tr key={row.id} className="hover:bg-gray-50 dark:hover:bg-slate-800/50 transition-colors">
                     <td className="p-4 font-medium text-foreground">{row.id}</td>
